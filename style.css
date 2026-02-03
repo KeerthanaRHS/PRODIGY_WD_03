@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: lavender;
+}
+
+h1 {
+    color: black;
+    margin-top: 30px;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 110px);
+    grid-template-rows: repeat(3, 110px);
+    gap: 12px;
+    justify-content: center;
+    margin: 30px auto;
+}
+
+.cell {
+    background: lightsteelblue;
+    border-radius: 10px;
+    font-size: 48px;
+    font-weight: bold;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.cell:hover {
+    transform: scale(1.05);
+    background: cornflowerblue;
+}
+
+#status {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 20px;
+    color: black;
+}
+
+button {
+    padding: 10px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: royalblue;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: navy;
+}
